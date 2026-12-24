@@ -38,7 +38,28 @@ def pickaxe():
     move(-100, 200)
     square()
 
+def pentagon():
+    for i in range(5):
+        t.forward(100)
+        t.left(72)
 
+def polygon(sides):
+    n = 1
+    for i in range(sides):
+        t.forward(50)
+        t.left(360/sides)
+        print(n)
+        print(sides * n / 100)
+        n += 1
+
+t.speed(10)
+t.shape("turtle")
+
+square()
+move(150, -150)
+pentagon()
+move(150, 150)
+polygon(8977687678677798787787897797987987)
 
 t.screen.mainloop()
 
